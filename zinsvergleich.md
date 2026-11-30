@@ -1,5 +1,46 @@
 # Zinsvergleich DE/NL — reguläre Zinsen (ohne Aktionszins)
 
+## Stand: 30.11.2026 (KW49)
+
+Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt. Direkter Abruf der Vergleichsseiten (Biallo, geld.nl) war diese Woche netzwerkseitig nicht möglich — alle Angaben stammen aus Websuche-Zusammenfassungen.
+
+### Deutschland (Tagesgeld)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Ferratum Bank (Multitude Bank, Malta) | DE | 3,60 % p.a. | Einheitlicher Basiszins ohne Unterscheidung Neu-/Bestandskunden laut Biallo (zuletzt bestätigt 13.10.2026), seit mehreren Wochen unverändert; Einlagensicherung über Malta, nicht die deutsche Entschädigungseinrichtung |
+| Trading212 (Geldmarktfonds, kein klassisches Tagesgeldkonto) | DE | 2,80 % p.a. | Dauerhafter variabler Satz seit 01.11.2026 nach Auslaufen der befristeten Neukundenaktion (3,50–4,20 %); rechtlich eine Geldmarktfonds-Anlage, kein Einlagenkonto mit klassischer Einlagensicherung; Zins muss in der App aktiv eingeschaltet werden |
+| Scalable Capital | DE | 2,60 % p.a. | Mehrere aktuelle Quellen (Stand September 2026) bestätigen 2,60 % variabel und unbegrenzt auch **ohne** PRIME+-Abo; ältere Quelle nennt 2,50 % — vor Abschluss aktuellen Stand prüfen |
+| Ascory Bank | DE | 2,00–2,50 % p.a. | Weiterhin uneinheitliche Quellenlage: web.de nennt 2,50 % für Bestandskunden (Stand 08.09.2026), Verivox ebenfalls 2,50 % (Stand 01.07.2026), modern-banking.de dagegen nur 2,00 % ab 2.500 € (seit 01.04.2026); konservativ eher am unteren Ende ansetzen und vor Abschluss direkt bei der Bank verifizieren |
+| Ayvens Bank | DE | 2,30 % p.a. | Laut Finanztip/Biallo einer der Anbieter mit dauerhaft guten Zinsen; Tabellenwert aus April 2026, diese Woche keine neuere Bestätigung gefunden |
+
+### Niederlande (Spaarrekening)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Nordax Bank (via Raisin) | NL | 2,45 % p.j. | Reguläre, jederzeit frei verfügbare Spaarrekening, kein Aktionszins; laut Raisin (Stand 09.11.2026) weiterhin 5 Partnerbanken auf diesem Niveau (Nordax, Renault Bank, Avarda Bank, Resurs Bank, Distingo Bank) — höchster variabler Dauerzins auf der Plattform |
+| Santander Consumer Bank | NL | 2,00 % p.j. | Reguläre Rente nach Ablauf der befristeten Einführungsaktion; aktuelle Top-5-Liste (geld.nl, November 2026) zeigt 3,01 % nur als 6-monatige Aktion für Neukunden, danach fällt der Zins auf diesen Dauerwert zurück |
+| bunq Easy Savings | NL | 1,51 % p.j. | Reguläre Basisrente ohne Aktion (zuletzt bestätigt für August 2026); die aktuell beworbene Bonusrente (3,01–3,11 % laut Dutchreview/geld.nl) ist befristet und gilt nur oberhalb eines Schwellensaldos — hier bewusst nicht berücksichtigt |
+| NIBC Direct | NL | ≈ 1,55 % p.j. | Dauerzins laut Vergleichsportal (Stand Oktober 2026) — niedriger als in Vorwochen angenommen (dort ≈ 2,00 %); vor Abschluss aktuellen Stand prüfen |
+| Knab | NL | ≈ 1,25–1,50 % p.j. | Reguläre Rente laut Vergleichsportalen deutlich niedriger als in Vorwochen angenommen (dort ≈ 2,00 %); zudem ist Knab seit der rechtlichen Fusion am 29.11.2025 keine eigenständige niederländische Bank mehr, sondern eine niederländische Zweigstelle der BAWAG (Einlagensicherung entsprechend geändert) |
+
+**Quellen (KW49):**
+- [Biallo – Ferratum Tagesgeld 3,60 % Basiszins](https://www.biallo.de/tagesgeld/news/ferratum-tagesgeld-3-60-prozent-basiszins/)
+- [Biallo – Tagesgeld mit dauerhaft hohen Zinsen](https://www.biallo.de/geldanlage/news/tagesgeld-mit-dauerhaft-hohen-zinsen-diese-anbieter-lohnen-sich-wirklich/)
+- [mydealz – Scalable Capital Tagesgeld mit 2,6 %, kein zeitlich begrenzter Aktionszins](https://www.mydealz.de/deals/scalable-capital-tagesgeld-mit-26-kein-zeitlich-begrenzter-aktionszins-2833125)
+- [web.de – Prozent aufs Tagesgeld (Ascory Bank Bestandskunden)](https://web.de/magazine/wirtschaft/prozent-aufs-tagesgeld-zinsen-banken-42704180)
+- [Biallo – Neobroker-Zinsen (Trading212)](https://www.biallo.de/geldanlage/news/neobroker-zinsen-september-2026/)
+- [Finanztip – Tagesgeld-Vergleich](https://www.finanztip.de/tagesgeld/tagesgeld-zinsen/)
+- [Raisin – 2,45 % spaarrente bij 5 banken](https://www.raisin.com/nl-nl/nieuws/2-45-procent-spaarrente-bij-5-banken/)
+- [Geld.nl – Top 5 hoogste spaarrentes november 2026](https://www.geld.nl/sparen/expert/nieuws/de-top-5-hoogste-spaarrentes-november-2026)
+- [Dutchreview – bunq raises bonus interest](https://dutchreview.com/financial/bunq-raises-bonus-interest-3-01-percent-on-dutch-savings/)
+- [HomeFinance.nl – Knab spaarrente actuele tarieven](https://www.homefinance.nl/knab-spaarrente-actuele-tarieven-en-spaarvoorwaarden-uitgelegd/)
+- [Geld.nl – Knab niet langer onder Nederlands depositogarantiestelsel](https://www.geld.nl/sparen/expert/nieuws/knab-niet-langer-onder-nederlands-depositogarantiestelsel)
+
+_Hinweis: Mehrere Angebote (insbesondere Ascory Bank, NIBC, Knab) zeigen weiterhin widersprüchliche oder uneinheitliche Datenlagen zwischen Vergleichsportalen, teils mit deutlichen Abweichungen zur Vorwoche. Vor einer Anlageentscheidung die aktuellen Konditionen direkt beim Anbieter prüfen._
+
+---
+
 ## Stand: 23.11.2026 (KW48)
 
 Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt.
