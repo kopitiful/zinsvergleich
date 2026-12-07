@@ -1,5 +1,45 @@
 # Zinsvergleich DE/NL — reguläre Zinsen (ohne Aktionszins)
 
+## Stand: 07.12.2026 (KW50)
+
+Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt.
+
+### Deutschland (Tagesgeld)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Ferratum Bank (Multitude Bank, Malta) | DE | 3,60 % p.a. | Einheitlicher Basiszins ohne Unterscheidung Neu-/Bestandskunden laut Biallo (zuletzt bestätigt 13.10.2026), seit mehreren Wochen unverändert; eine einzelne Testquelle (finanzwissen.de, Nov. 2026) nennt abweichend 3,00 % — vor Abschluss aktuellen Stand prüfen; Einlagensicherung über Malta, nicht die deutsche Entschädigungseinrichtung |
+| Trading212 (Geldmarktfonds, kein klassisches Tagesgeldkonto) | DE | 2,80 % p.a. | Dauerhafter variabler Satz seit 01.11.2026 nach Auslaufen der befristeten Neukundenaktion; diese Woche keine neuere Bestätigung gefunden; rechtlich eine Geldmarktfonds-Anlage, kein Einlagenkonto mit klassischer Einlagensicherung; Zins muss in der App aktiv eingeschaltet werden |
+| Scalable Capital | DE | 2,60 % p.a. | Von Capitalo am 03.12.2026 explizit als höchster bestätigter Dauerzins ohne Aktion genannt; variabel, unbegrenzter Betrag, laut mehreren Quellen auch **ohne** PRIME+-Abo |
+| Ascory Bank | DE | 2,00–2,75 % p.a. | Weiterhin uneinheitliche Quellenlage: Biallo-Vergleichsrechner (Stand 01.10.2026) nennt 2,75 % für Bestandskunden ab 2.500 €, ein älterer Biallo-Stand (Aug. 2026) nur 2,30 %, modern-banking.de (seit 01.04.2026) nur 2,00 %; konservativ eher am unteren Ende ansetzen und vor Abschluss direkt bei der Bank verifizieren |
+| Ayvens Bank | DE | 2,30 % p.a. | Laut Finanztip/Biallo einer der Anbieter mit dauerhaft guten Zinsen; Tabellenwert aus April 2026, diese Woche keine neuere Bestätigung gefunden |
+
+### Niederlande (Spaarrekening)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Nordax Bank (via Raisin) | NL | 2,45 % p.j. | Reguläre, jederzeit frei verfügbare Spaarrekening, kein Aktionszins; weiterhin mehrere Raisin-Partnerbanken (u. a. Renault Bank, Avarda Bank, Resurs Bank, Distingo Bank) auf diesem Niveau — höchster verlässlich bestätigter variabler Dauerzins auf der Plattform |
+| Banca Progetto (via Raisin) | NL | ≈ 2,25 % p.j. | Geld.nl nennt in einer Top-5-Übersicht (Stand 02.12.2026) für eine Raisin-Partnerbank 2,75 % als „höchste reguläre Rente ohne Aktion"; diese Zahl ließ sich diese Woche nicht verifizieren, aktuellere Produktblätter und Vergleichsseiten (u. a. bank.nl, homefinance.nl) zeigen für Banca Progetto nur ≈ 2,25 % — vor Abschluss unbedingt direkt bei Raisin/der Bank prüfen |
+| Santander Consumer Bank | NL | 2,00 % p.j. | Reguläre Rente nach Ablauf befristeter Einführungsaktionen; Basisintrest laut offiziellem Tarifblatt, seit Monaten nicht neu verifiziert |
+| NIBC Direct | NL | ≈ 1,55 % p.j. | Dauerzins laut Vergleichsportal (Stand Oktober 2026) — vor Abschluss aktuellen Stand prüfen |
+| bunq Easy Savings | NL | 1,51 % p.j. | Reguläre Basisrente ohne Aktion; aktuell beworbene Bonusrente ist befristet und gilt nur oberhalb eines Schwellensaldos — hier bewusst nicht berücksichtigt |
+
+**Quellen (KW50):**
+- [Biallo – Ferratum Tagesgeld 3,60 % Basiszins](https://www.biallo.de/tagesgeld/news/ferratum-tagesgeld-3-60-prozent-basiszins/)
+- [Capitalo – Studie Tagesgeld-Aktionszins (Scalable Capital 2,60 % als höchster Dauerzins, Stand 03.12.2026)](https://www.capitalo.de/anbieter/capitalo/news/studie-tagesgeld-aktionszins)
+- [Biallo – Ascory Bank Tagesgeld](https://www.biallo.de/tagesgeld/test/ascory-bank-tagesgeld/)
+- [Biallo – Tagesgeld mit dauerhaft hohen Zinsen](https://www.biallo.de/geldanlage/news/tagesgeld-mit-dauerhaft-hohen-zinsen-diese-anbieter-lohnen-sich-wirklich/)
+- [tagesgeldvergleich.net – Marktdurchschnitt](https://www.tagesgeldvergleich.net/index.html)
+- [Geld.nl – Top 5 hoogste spaarrentes december 2026](https://www.geld.nl/sparen/expert/nieuws/de-top-5-hoogste-spaarrentes-december-2026)
+- [ActueleRentestanden.nl – Deze spaarders krijgen nu minder rente dan de inflatie](https://www.actuelerentestanden.nl/blog/deze-spaarders-krijgen-nu-minder-rente-dan-de-inflatie-van)
+- [bank.nl – Banca Progetto](https://www.bank.nl/banken/banca-progetto/)
+- [Raisin – spaarrente verwachting december 2026](https://www.raisin.com/nl-nl/nieuws/spaarrente-verwachting-december-2026/)
+- [Keuze.nl – Spaarrente stijgt, ING/Rabobank/ABN AMRO doen niet mee](https://www.keuze.nl/nieuws/spaarrente-stijgt-ing-rabobank-abn-amro-doen-niet-mee)
+
+_Hinweis: Mehrere Angebote (insbesondere Ferratum, Ascory Bank, Banca Progetto) zeigen weiterhin widersprüchliche oder uneinheitliche Datenlagen zwischen Vergleichsportalen. Direkter Abruf einzelner Anbieter-Websites war diese Woche nur eingeschränkt möglich — Angaben stammen überwiegend aus Websuche-Zusammenfassungen. Vor einer Anlageentscheidung die aktuellen Konditionen direkt beim Anbieter prüfen._
+
+---
+
 ## Stand: 30.11.2026 (KW49)
 
 Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt. Direkter Abruf der Vergleichsseiten (Biallo, geld.nl) war diese Woche netzwerkseitig nicht möglich — alle Angaben stammen aus Websuche-Zusammenfassungen.
