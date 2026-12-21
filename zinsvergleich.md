@@ -1,5 +1,48 @@
 # Zinsvergleich DE/NL — reguläre Zinsen (ohne Aktionszins)
 
+## Stand: 21.12.2026 (KW52)
+
+Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt.
+
+### Deutschland (Tagesgeld)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Ferratum Bank (Multitude Bank, Malta) | DE | 3,60 % p.a. | Laut Biallo (Artikel vom 13.10.2026) einheitlicher Basiszins ohne Unterscheidung Neu-/Bestandskunden; eine separate Biallo-Vergleichstabelle (Stand 01.10.2026) nennt für Bestandskunden dagegen nur 3,00 % — Quellenlage weiterhin uneinheitlich wie in den Vorwochen, diese Woche keine neuere Primärbestätigung gefunden; Einlagensicherung über Malta, nicht die deutsche Entschädigungseinrichtung |
+| PSD Bank West | DE | 3,05 % p.a. | Laut Biallo-Vergleichstabelle für Bestandskunden (Stand 01.10.2026) aktuell zweithöchster dort gelisteter Dauerzins; diese Woche erstmals in diese Liste aufgenommen, vor Abschluss aktuellen Stand direkt bei der Bank prüfen |
+| Trading212 (Geldmarktfonds, kein klassisches Tagesgeldkonto) | DE | 2,80 % p.a. | Dauerhafter variabler Satz seit 01.11.2026 nach Auslaufen der befristeten Neukundenaktion; diese Woche keine neuere Bestätigung gefunden; rechtlich eine Geldmarktfonds-Anlage, kein Einlagenkonto mit klassischer Einlagensicherung; Zins muss in der App aktiv eingeschaltet werden |
+| Ascory Bank | DE | 2,00–2,75 % p.a. | Biallo-Vergleichstabelle (Stand 01.10.2026) nennt 2,75 % für Bestandskunden ab 2.500 €; ältere Biallo-Testseite nennt dagegen nur 2,30 %, modern-banking.de (seit 01.04.2026) nur 2,00 % — konservativ eher am unteren Ende ansetzen und vor Abschluss direkt bei der Bank verifizieren |
+| Scalable Capital | DE | 2,60 % p.a. | Weiterhin mehrfach als höchster bestätigter Dauerzins ohne Aktion genannt; variabel, unbegrenzter Betrag, laut mehreren Quellen auch **ohne** PRIME+-Abo; auf der niederländischen PRIME+-Rekening laut ActueleRentestanden (Stand 18.12.2026) ebenfalls 2,60 % als höchste reguläre Rente ohne Aktie |
+| Trade Republic | DE | 2,50 % p.a. | Dauerhafter Standardzins für Bestandskunden, orientiert sich am EZB-Einlagensatz (aktuell 2,50 %); eine einzelne, bislang unbestätigte Meldung (mobiflip.de) nennt eine Erhöhung des regulären Zinses auf 2,75 % zum 23.12.2026 — vor Verlass auf diesen höheren Wert weitere Bestätigung abwarten; Neukunden erhalten seit 01.12.2026 befristet bis 01.02.2027 einen Aktionszins von 5,00 % auf Guthaben bis 20.000 € |
+
+### Niederlande (Spaarrekening)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Crédit Agricole Savings | NL | 3,01 % p.j. | Unverändert zur Vorwoche (Quelle: Bank Nieuws, 03.12.2026) reguläre, variable Rente auf vrij opneembare spaarrekening ohne Aktionsperiode; diese Woche keine neue Primärbestätigung gefunden, und große niederländische Vergleichsportale (u. a. ActueleRentestanden) listen den Anbieter als neuen Marktteilnehmer (Start 28.10.2026 lt. banken.nl) noch nicht in ihren Ranglisten — Wert daher vor Abschluss unbedingt direkt beim Anbieter verifizieren |
+| Scalable Capital (PRIME+-Rekening) | NL | 2,60 % p.j. | Laut ActueleRentestanden (Peildatum 18.12.2026) weiterhin die höchste in deren Vergleich bestätigte reguläre Rente ohne Aktie; eine ältere Geld.nl-Quelle (02.12.2026) nennt für eine Raisin-Partnerbank (Banca Progetto) abweichend 2,75 %, ließ sich aber auch diese Woche nicht verifizieren |
+| Trade Republic | NL | ≈ 2,50 % p.j. | Korrektur gegenüber Vorwoche (dort 3,00 % laut älteren Quellen): mehrere Quellen (bankinggeek.com, banken.nl) deuten darauf hin, dass der reguläre Zins für Bestandskunden an den EZB-Einlagensatz gekoppelt ist (aktuell 2,50 %) und damit niedriger liegt als zuvor angenommen; eine Quelle (bankinggeek.com, Stand Juni 2026) nennt sogar nur 2,00 % für Bestandskunden, während Neukunden bis 50.000 € 3,00 % erhalten — Datenlage weiterhin uneinheitlich, vor Abschluss direkt in der App prüfen; aktuell zudem befristeter Aktionszins von 4,00 % bis 20.000 € für Neukunden |
+| Nordax Bank (via Raisin) | NL | 2,45 % p.j. | Reguläre, jederzeit frei verfügbare Spaarrekening, kein Aktionszins; diese Woche keine neue Bestätigung gefunden, mehrere Raisin-Partnerbanken (u. a. Renault Bank, Avarda Bank, Resurs Bank, Distingo Bank) weiterhin auf diesem Niveau |
+| Santander Consumer Bank | NL | 2,00 % p.j. | Reguläre Rente nach Ablauf befristeter Einführungsaktionen; Basisintrest laut offiziellem Tarifblatt, seit Monaten nicht neu verifiziert |
+
+**Quellen (KW52):**
+- [Biallo – Ferratum Tagesgeld 3,60 % Basiszins](https://www.biallo.de/tagesgeld/news/ferratum-tagesgeld-3-60-prozent-basiszins/)
+- [Biallo – Tagesgeld für Bestandskunden: Dauerhaft hohe Zinsen im Vergleich](https://www.biallo.de/vergleiche/tagesgeld-vergleich-bestandskunden/)
+- [Biallo – Ascory Bank Tagesgeld](https://www.biallo.de/tagesgeld/test/ascory-bank-tagesgeld/)
+- [Biallo – Tagesgeld mit dauerhaft hohen Zinsen](https://www.biallo.de/geldanlage/news/tagesgeld-mit-dauerhaft-hohen-zinsen-diese-anbieter-lohnen-sich-wirklich/)
+- [infranken.de – Bis zu 6 Prozent: Das sind aktuell die höchsten Tagesgeldzinsen (Dezember 2026)](https://www.infranken.de/ratgeber/karriere-geld/tagesgeldzinsen-dezember-2026-top-angebote-und-ihre-haken-art-6405048)
+- [mobiflip.de – Trade Republic erhöht die Zinsen auf 2,75 Prozent](https://www.mobiflip.de/trade-republic-erhoeht-die-zinsen-auf-275-prozent/)
+- [neuebanken.de – Trade Republic 5 Prozent Zinsen für Neukunden](https://www.neuebanken.de/trade-republic-5-prozent-zinsen-neukunden/)
+- [ActueleRentestanden.nl – Hoogste spaarrente (Peildatum 18.12.2026)](https://www.actuelerentestanden.nl/sparen/spaarrente.asp)
+- [Geld.nl – Top 5 hoogste spaarrentes december 2026](https://www.geld.nl/sparen/expert/nieuws/de-top-5-hoogste-spaarrentes-december-2026)
+- [Keuze.nl – Hoogste spaarrente Nederland](https://www.keuze.nl/spaarrente-vergelijken/hoogste-spaarrente-nederland)
+- [banken.nl – Crédit Agricole lanceert spaarplatform Crédit Agricole Savings in Nederland](https://www.banken.nl/nieuws/27525/credit-agricole-lanceert-spaarplatform-credit-agricole-savings-in-nederland)
+- [bankinggeek.com – Trade Republic Spaarrekening review 2026](https://bankinggeek.com/nl/trade-republic-spaarrekening-review/)
+
+_Hinweis: Mehrere Angebote (insbesondere Ferratum, Ascory Bank, Crédit Agricole Savings, Trade Republic NL) zeigen weiterhin widersprüchliche oder uneinheitliche Datenlagen zwischen Vergleichsportalen. Die Korrektur bei Trade Republic NL gegenüber der Vorwoche zeigt, wie stark sich Angaben je nach Quelle unterscheiden können. Vor einer Anlageentscheidung die aktuellen Konditionen direkt beim Anbieter prüfen._
+
+---
+
 ## Stand: 14.12.2026 (KW51)
 
 Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt.
