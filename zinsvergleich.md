@@ -1,5 +1,48 @@
 # Zinsvergleich DE/NL — reguläre Zinsen (ohne Aktionszins)
 
+## Stand: 28.12.2026 (KW53)
+
+Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt.
+
+### Deutschland (Tagesgeld)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Ferratum Bank (Multitude Bank, Malta) | DE | 3,60 % p.a. | Laut Biallo weiterhin unverändert der höchste genannte Basiszins (Stand 13.10.2026), angeblich einheitlich für Neu- und Bestandskunden; eine neuere Quelle (finanzwissen.de, Test 11/2026) nennt dagegen nur 3,00 % p.a. für Neu- und Bestandskunden gleichermaßen, tagesgeldvergleich.net sogar nur 2,60 % — Quellenlage bleibt uneinheitlich, konservativ eher am unteren Ende ansetzen; Einlagensicherung über Malta, nicht die deutsche Entschädigungseinrichtung |
+| Trading212 (Geldmarktfonds, kein klassisches Tagesgeldkonto) | DE | 2,80 % p.a. | Dauerhafter variabler Satz seit 01.11.2026 nach Auslaufen der befristeten Neukundenaktion; diese Woche keine neuere Bestätigung gefunden; rechtlich eine Geldmarktfonds-Anlage, kein Einlagenkonto mit klassischer Einlagensicherung; Zins muss in der App aktiv eingeschaltet werden |
+| Trade Republic | DE | 2,75 % p.a. | **Aktualisiert:** Mehrere Quellen (mobiflip.de, inside-digital.de, t-online, Stand 21.–23.12.2026) berichten übereinstimmend, dass Trade Republic den regulären Guthabenzins zum 23.12.2026 von 2,50 % auf 2,75 % p.a. anhebt — gekoppelt an die EZB-Einlagensatzerhöhung auf 2,75 % zum selben Datum; gilt laut Berichten für Neu- **und** Bestandskunden. Eine Primärbestätigung durch Trade Republic selbst liegt noch nicht vor, vor Abschluss Zins in der App prüfen. Zusätzlich befristeter Aktionszins von 5,00 % bis 20.000 € für Neukunden bzw. über Weiterempfehlung für Bestandskunden |
+| PSD Bank West | DE | ≈ 2,40 % p.a. (unsicher) | **Herabgestuft gegenüber Vorwoche:** Laut Biallo (Stand 01.10.2026) gilt der dort genannte Satz von 3,05 % ausdrücklich nur für *neu angelegtes* Geld; für bereits vorhandene Bestandsguthaben wird separat ein gesondert zu beantragender, niedrigerer Zins gezahlt (Höhe von Biallo nicht genannt). Eine ältere Biallo-Vergleichstabelle (23.09.2026) nennt für Bestandskunden einen Wert von ca. 2,40 %, tagesgeldvergleich.net (23.06.2026) nur 2,00 % — der zuvor als Dauerzins gelistete Wert von 3,05 % ist damit **kein** bestätigter Bestandskundenzins; vor Abschluss unbedingt direkt bei der Bank nachfragen |
+| Scalable Capital | DE | 2,60 % p.a. | Weiterhin mehrfach als höchster zuverlässig bestätigter Dauerzins ohne Aktion genannt; variabel, unbegrenzter Betrag, laut mehreren Quellen auch **ohne** PRIME+-Abo; auf der niederländischen PRIME+-Rekening laut ActueleRentestanden (Peildatum 19.12.2026) ebenfalls 2,60 % als höchste reguläre Rente ohne Aktie bestätigt |
+| Ascory Bank | DE | 2,00–2,75 % p.a. | Diese Woche keine neue Bestätigung gefunden; Quellenlage weiterhin uneinheitlich (Biallo 2,75 % für Bestandskunden ab 2.500 €, modern-banking.de nur 2,00 %) — konservativ eher am unteren Ende ansetzen und vor Abschluss direkt bei der Bank verifizieren |
+
+### Niederlande (Spaarrekening)
+
+| Anbieter | Land | Zins | Anmerkung |
+|---|---|---|---|
+| Crédit Agricole Savings | NL | 3,01 % p.j. (unbestätigt) | Diese Woche weiterhin keine neue, NL-spezifische Primärbestätigung gefunden; Test-Achats/Test-Aankoop (17.12.2026) nennt für Crédit Agricole Savings in **Belgien** 3,10–3,25 % auf Festgeld — das ist weder NL noch die vrij opneembare Spaarrekening und daher nicht direkt übertragbar. Wert aus Vorwochen (Quelle: Bank Nieuws, 03.12.2026) unverändert übernommen, aber vor Abschluss unbedingt direkt beim Anbieter verifizieren |
+| Scalable Capital (PRIME+-Rekening) | NL | 2,60 % p.j. | Laut ActueleRentestanden (Peildatum 19.12.2026) erneut bestätigt als höchste reguläre Rente ohne Aktie in deren Vergleich; variabel |
+| Trade Republic | NL | ≈ 2,75 % p.j. (abgeleitet, unbestätigt) | **Mögliche Erhöhung:** Da der deutsche Standardzins von Trade Republic laut mehreren Quellen zum 23.12.2026 von 2,50 % auf 2,75 % angehoben wurde (gekoppelt an den EZB-Einlagensatz) und Trade Republic NL denselben Mechanismus nutzt, ist eine Erhöhung auf ≈ 2,75 % auch für NL wahrscheinlich; eine NL-spezifische Primärbestätigung liegt diese Woche aber nicht vor — vor Abschluss unbedingt in der App prüfen. Zusätzlich befristeter Aktionszins von 4,00 % bis 20.000 € für Neukunden (laut ActueleRentestanden, Peildatum 19.12.2026) |
+| Nordax Bank (via Raisin) | NL | 2,45 % p.j. | Reguläre, jederzeit frei verfügbare Spaarrekening, kein Aktionszins; diese Woche keine neue Bestätigung gefunden, mehrere Raisin-Partnerbanken (u. a. Renault Bank, Avarda Bank, Resurs Bank, Distingo Bank) weiterhin auf diesem Niveau |
+| Santander Consumer Bank | NL | 2,00 % p.j. | Reguläre Rente nach Ablauf befristeter Einführungsaktionen; Basisintrest laut offiziellem Tarifblatt, seit Monaten nicht neu verifiziert |
+
+**Quellen (KW53):**
+- [Biallo – Ferratum Tagesgeld 3,60 % Basiszins](https://www.biallo.de/tagesgeld/news/ferratum-tagesgeld-3-60-prozent-basiszins/)
+- [finanzwissen.de – Ferratum Tagesgeld Test](https://finanzwissen.de/anbieter/ferratum/test/tagesgeld/)
+- [tagesgeldvergleich.net – Ferratum Bank Tagesgeld](https://www.tagesgeldvergleich.net/tagesgeldvergleich/ferratum-bank-tagesgeld.html)
+- [mobiflip.de – Trade Republic erhöht die Zinsen auf 2,75 Prozent](https://www.mobiflip.de/trade-republic-erhoeht-die-zinsen-auf-275-prozent/)
+- [inside-digital.de – Trade Republic mit Rekord-Zinsen bei Tagesgeld](https://www.inside-digital.de/news/trade-republic-mit-rekord-zinsen-bei-tagesgeld)
+- [Biallo – Tagesgeld PSD Bank West 3,05 %](https://www.biallo.de/tagesgeld/news/tagesgeld-psd-bank-west-3-05-prozent/)
+- [tagesgeldvergleich.net – PSD Banken-Zinsen im Vergleich](https://www.tagesgeldvergleich.net/statistiken/psd-banken-sparzinsen.html)
+- [Biallo – Ascory Bank Tagesgeld](https://www.biallo.de/tagesgeld/test/ascory-bank-tagesgeld/)
+- [ActueleRentestanden.nl – Hoogste spaarrente (Peildatum 19.12.2026)](https://www.actuelerentestanden.nl/sparen/spaarrente.asp)
+- [banken.nl – Crédit Agricole lanceert spaarplatform Crédit Agricole Savings in Nederland](https://www.banken.nl/nieuws/27525/credit-agricole-lanceert-spaarplatform-credit-agricole-savings-in-nederland)
+- [Test-Achats – Rentestijging impact sparen](https://www.test-aankoop.be/invest/beleggen/markten-en-wisselkoersen/artikels/rentestijging-impact-sparen-obligaties-aandelen)
+- [Raisin – Spaarrente verwachting december 2026](https://www.raisin.com/nl-nl/nieuws/spaarrente-verwachting-december-2026/)
+
+_Hinweis: Wichtigste Änderung diese Woche: PSD Bank West musste gegenüber den Vorwochen herabgestuft werden — der bislang als Dauerzins gelistete Satz von 3,05 % gilt laut Biallo tatsächlich nur für neu angelegtes Geld, nicht für Bestandsguthaben. Trade Republic (DE) wurde dagegen auf 2,75 % angehoben (EZB-gekoppelt, mehrfach bestätigt); die analoge Erhöhung für Trade Republic NL ist plausibel, aber noch nicht NL-spezifisch bestätigt. Vor einer Anlageentscheidung die aktuellen Konditionen direkt beim Anbieter prüfen._
+
+---
+
 ## Stand: 21.12.2026 (KW52)
 
 Reguläre, unbefristete Zinsen auf frei verfügbares Tagesgeld (DE) bzw. Spaargeld (NL) — gilt auch für Bestandskunden, keine befristeten Neukunden-Lockzinsen. Werte wurden anhand aktueller Vergleichsportale und Bank-Pressemeldungen recherchiert; bei widersprüchlichen oder älteren Quellenangaben ist dies in der Anmerkung vermerkt.
